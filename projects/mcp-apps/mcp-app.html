@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculateur d'automatisation</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;padding:20px;font:15px/1.45 var(--font-sans,system-ui,sans-serif);
+ color:var(--color-text-primary,light-dark(#1c1c1a,#f2f1ed));background:var(--color-background-primary,light-dark(#fff,#262624))}
+h1{font-size:18px;margin:0 0 16px;overflow-wrap:anywhere}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;margin:0 0 20px}
+dt{font-size:13px;color:var(--color-text-secondary,light-dark(#5c5b56,#b8b6ae))}
+dd{margin:0;font-size:26px;font-weight:600;font-variant-numeric:tabular-nums}
+label{display:grid;grid-template-columns:1fr auto;gap:2px 12px;margin-bottom:12px}
+output{font-variant-numeric:tabular-nums;font-weight:600}
+input{grid-column:1/-1;width:100%;accent-color:#19715f;min-height:24px}
+button{font:inherit;font-weight:600;padding:10px 16px;border:0;border-radius:8px;background:#19715f;color:#fff;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#etat{min-height:1.45em;margin:10px 0 0;font-size:13px}
+</style>
+</head>
+<body>
+<h1 id="tache">En attente d'une tâche…</h1>
+<dl class="res">
+ <div><dt>Gagnées par mois</dt><dd id="mois">–</dd></div>
+ <div><dt>Rentable en</dt><dd id="rentable">–</dd></div>
+ <div><dt>Gain net, 1re année</dt><dd id="annee">–</dd></div>
+</dl>
+<div id="reglages">
+ <label>Durée à la main <output></output><input name="minutes" type="range" min="1" max="240" data-unite="min" disabled></label>
+ <label>Fréquence <output></output><input name="foisParSemaine" type="range" min="1" max="100" data-unite="fois/sem." disabled></label>
+ <label>Temps de mise en place <output></output><input name="heuresMiseEnPlace" type="range" min="0" max="100" data-unite="h" disabled></label>
+ <button type="button" disabled>Envoyer à l'assistant</button>
+</div>
+<p id="etat" role="status"></p>
+<script type="module" src="/src/mcp-app.ts"></script>
+</body>
+</html>
