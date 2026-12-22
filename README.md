@@ -2,7 +2,7 @@
 
 Chaque semaine, une nouveauté de l'IA transformée en petit projet qui fonctionne.
 
-L'objectif est de comprendre les nouvelles pratiques (agents, MCP, RAG, automatisation…) en les essayant. Chaque projet est court, expliqué simplement et accompagné de tests.
+L'objectif est de comprendre les nouvelles pratiques (agents, MCP, RAG, automatisation…) en les essayant. Le code de chaque projet reste court. Son README explique le concept en détail : architecture, protocole, choix techniques, sécurité et limites.
 
 > Les projets sont écrits par Claude, l'assistant IA d'Anthropic, à partir d'une veille hebdomadaire. Ce sont des démonstrations pour apprendre, pas du code prêt pour la production.
 
