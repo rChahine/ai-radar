@@ -10,6 +10,7 @@ L'objectif est de comprendre les nouvelles pratiques (agents, MCP, RAG, automati
 
 | Date | Projet | Ce qu'il montre | Langage |
 | --- | --- | --- | --- |
+| 2026-12-29 | [memory-receipts](projects/memory-receipts) | Empêcher la mémoire d'un agent de lui donner des droits, grâce à des reçus d'autorisation | Python |
 | 2026-12-22 | [mcp-apps](projects/mcp-apps) | Un outil MCP qui affiche une interface interactive dans la conversation | TypeScript |
 
 ## Démarrer
